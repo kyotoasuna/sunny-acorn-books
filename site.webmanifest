@@ -1,0 +1,20 @@
+{
+  "name": "Sunny Acorn Books",
+  "short_name": "Sunny Acorn",
+  "description": "Coloring books and mini encyclopedias for curious children.",
+  "icons": [
+    {
+      "src": "assets/images/favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/images/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#fffaf0",
+  "background_color": "#fffaf0",
+  "display": "standalone"
+}
